@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "puppeteer": "^24.31.0"
+  },
+  "scripts": {
+    "dev": "run dev"
+  }
+}
